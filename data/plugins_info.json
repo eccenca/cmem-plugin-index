@@ -63,6 +63,13 @@
         "latest_version_time": "2026-09-16T08:42:49"
     },
     {
+        "id": "cmem-plugin-graphsigning",
+        "name": "cmem-plugin-graphsigning",
+        "summary": "Compute hashes and signatures over Knowledge Graphs.",
+        "latest_version": "0.5.0",
+        "latest_version_time": "2026-11-09T23:45:42"
+    },
+    {
         "id": "cmem-plugin-hetzner",
         "name": "cmem-plugin-hetzner",
         "summary": "A Corporate Memory plugin to interact with the Hetzner API.",
