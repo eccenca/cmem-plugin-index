@@ -122,8 +122,8 @@
         "id": "cmem-plugin-llm",
         "name": "cmem-plugin-llm",
         "summary": "Interact with Large Language Models (Execute Instructions, Create Embeddings).",
-        "latest_version": "2.5.2",
-        "latest_version_time": "2026-09-24T05:59:50"
+        "latest_version": "3.0.0",
+        "latest_version_time": "2026-11-26T11:17:29"
     },
     {
         "id": "cmem-plugin-logpoint",
@@ -227,8 +227,8 @@
         "id": "cmem-plugin-random",
         "name": "cmem-plugin-random",
         "summary": "Select random samples and generate random values.",
-        "latest_version": "0.7.0",
-        "latest_version_time": "2026-08-05T10:35:14"
+        "latest_version": "0.7.1",
+        "latest_version_time": "2026-11-26T11:11:05"
     },
     {
         "id": "cmem-plugin-reason",
@@ -304,7 +304,7 @@
         "id": "cmem-plugin-yaml",
         "name": "cmem-plugin-yaml",
         "summary": "Parse YAML documents into JSON files or entities.",
-        "latest_version": "2.0.1",
-        "latest_version_time": "2026-09-08T20:45:39"
+        "latest_version": "2.0.2",
+        "latest_version_time": "2026-11-26T08:45:03"
     }
 ]
