@@ -14,6 +14,13 @@
         "latest_version_time": "2026-08-04T11:11:28"
     },
     {
+        "id": "cmem-plugin-calendar",
+        "name": "cmem-plugin-calendar",
+        "summary": "Generate calendar reference graphs and annotate them with holidays and working days",
+        "latest_version": "0.5.2",
+        "latest_version_time": "2026-12-02T13:59:10"
+    },
+    {
         "id": "cmem-plugin-ckan",
         "name": "cmem-plugin-ckan",
         "summary": "Publish and receive dataset files from a CKAN service.",
