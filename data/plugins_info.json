@@ -10,8 +10,8 @@
         "id": "cmem-plugin-auth",
         "name": "cmem-plugin-auth",
         "summary": "Authenticate to services and provide the OAuth2 access token for other tasks.",
-        "latest_version": "4.1.0",
-        "latest_version_time": "2026-08-04T11:11:28"
+        "latest_version": "4.2.0",
+        "latest_version_time": "2026-12-09T12:49:38"
     },
     {
         "id": "cmem-plugin-calendar",
@@ -264,6 +264,13 @@
         "summary": "Send or receive data from your organization´s Salesforce account.",
         "latest_version": "2.2.1",
         "latest_version_time": "2026-09-09T05:46:12"
+    },
+    {
+        "id": "cmem-plugin-scrape",
+        "name": "cmem-plugin-scrape",
+        "summary": "Scrape HTML documents into entities with CSS or XPath selectors.",
+        "latest_version": "1.0.0",
+        "latest_version_time": "2026-12-08T21:56:15"
     },
     {
         "id": "cmem-plugin-shapes",
