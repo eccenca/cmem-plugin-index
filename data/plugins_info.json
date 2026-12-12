@@ -49,6 +49,13 @@
         "latest_version_time": "2026-07-03T12:59:35"
     },
     {
+        "id": "cmem-plugin-geocoding",
+        "name": "cmem-plugin-geocoding",
+        "summary": "Geocoding and reverse geocoding with OGC compatible services (e.g. BKG OpenSearch GeoTemporal Service).",
+        "latest_version": "1.1.0",
+        "latest_version_time": "2026-12-10T10:18:43"
+    },
+    {
         "id": "cmem-plugin-git",
         "name": "cmem-plugin-git",
         "summary": "Pull and push files from a git Repository.",
@@ -159,6 +166,13 @@
         "summary": "Send messages to Mattermost channels and users.",
         "latest_version": "2.5.0",
         "latest_version_time": "2026-09-06T09:37:46"
+    },
+    {
+        "id": "cmem-plugin-mcp",
+        "name": "cmem-plugin-mcp",
+        "summary": "Call tools and read resources on Model Context Protocol (MCP) servers.",
+        "latest_version": "1.0.0",
+        "latest_version_time": "2026-12-11T15:04:33"
     },
     {
         "id": "cmem-plugin-nextcloud",
