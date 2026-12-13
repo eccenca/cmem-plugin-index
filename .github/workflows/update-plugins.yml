@@ -6,20 +6,38 @@ on:
     - cron: "0 0 * * *"  # Runs daily at midnight UTC
   workflow_dispatch:  # Allows manual triggering
 
+# This repository hands workflows a read/write token across every scope by
+# default, and the job below passes that token to a third party action. Narrow
+# it to the single scope the job actually needs: committing the regenerated
+# index back to the branch.
+permissions:
+  contents: write
+
 jobs:
   update-plugin-list:
     runs-on: ubuntu-latest
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
+      # repo-token is not optional in practice: without it the action asks the
+      # GitHub API for the Task release unauthenticated, and the shared runner
+      # IP address is rate limited long before this job gets a turn. That is
+      # what made the scheduled run of 2026-12-13 fail.
+      #
+      # Because that hands a credential to a third party, this one action is
+      # pinned to the commit of its v3.0.0 release rather than to `@v3`, which
+      # is a *branch* the maintainer can move at any time - and currently does
+      # point somewhere other than the tag. Bump it deliberately.
       - name: Install Task
-        uses: arduino/setup-task@v2
+        uses: arduino/setup-task@bfe25a35f5c1f609e1d6153197b3b42a04ae054c  # v3.0.0
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up python
         id: setup-python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.13'
 
