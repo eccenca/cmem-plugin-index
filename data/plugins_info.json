@@ -80,8 +80,8 @@
         "id": "cmem-plugin-graphql",
         "name": "cmem-plugin-graphql",
         "summary": "Send queries to a GraphQL endpoint and process the results in a workflow.",
-        "latest_version": "7.0.0",
-        "latest_version_time": "2026-09-16T08:42:49"
+        "latest_version": "7.0.1",
+        "latest_version_time": "2026-12-14T12:40:56"
     },
     {
         "id": "cmem-plugin-graphsigning",
@@ -241,8 +241,8 @@
         "id": "cmem-plugin-pyshacl",
         "name": "cmem-plugin-pyshacl",
         "summary": "Validate your Knowledge Graphs based on tests generated from SHACL shapes.",
-        "latest_version": "5.4.1",
-        "latest_version_time": "2026-08-25T09:23:47"
+        "latest_version": "5.4.2",
+        "latest_version_time": "2026-12-14T12:40:19"
     },
     {
         "id": "cmem-plugin-querycatalog",
@@ -290,8 +290,8 @@
         "id": "cmem-plugin-shapes",
         "name": "cmem-plugin-shapes",
         "summary": "Generate SHACL shapes from an instance data graph.",
-        "latest_version": "4.5.1",
-        "latest_version_time": "2026-09-08T21:58:43"
+        "latest_version": "4.5.2",
+        "latest_version_time": "2026-12-14T12:44:19"
     },
     {
         "id": "cmem-plugin-splitfile",
