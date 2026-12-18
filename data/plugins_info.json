@@ -175,6 +175,13 @@
         "latest_version_time": "2026-12-11T15:04:33"
     },
     {
+        "id": "cmem-plugin-memgraph",
+        "name": "cmem-plugin-memgraph",
+        "summary": "Exchange data between Corporate Memory and memgraph",
+        "latest_version": "1.1.1",
+        "latest_version_time": "2026-12-17T10:04:53"
+    },
+    {
         "id": "cmem-plugin-nextcloud",
         "name": "cmem-plugin-nextcloud",
         "summary": "Extract and process data from your Nextcloud instance.",
